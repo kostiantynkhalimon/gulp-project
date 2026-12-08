@@ -1,0 +1,66 @@
+$bg-color: #0f172a;
+$card-bg: #1e293b;
+$accent: #38bdf8;
+$text-main: #f8fafc;
+$text-muted: #94a3b8;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: $bg-color;
+  color: $text-main;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background-color: $card-bg;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 36px;
+  max-width: 520px;
+  width: 100%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+
+  &__title {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+
+    span {
+      color: $accent;
+    }
+  }
+
+  &__desc {
+    color: $text-muted;
+    margin-bottom: 24px;
+    line-height: 1.6;
+  }
+
+  &__list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    li {
+      padding: 10px 14px;
+      background: rgba($accent, 0.1);
+      border-left: 3px solid $accent;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      user-select: none;
+    }
+  }
+}
